@@ -37,5 +37,5 @@ Two .pdf files, compare_elements.pdf and compare_thickness.pdf
 
 Example output here: [Google Drive - Solar Public](https://lh3.googleusercontent.com/-skJ7_yrP4H8/WAC-NEq9JLI/AAAAAAAA-tM/UAVEb-HZzmUgdZGEnrhx-rRFDu0hUoS0QCL0B/h1982/724272857972446952%253Faccount_id%253D1)
 
-## Versions
+### Versions
 * 13.10.16 - basic version. Default options are to generate pdf's of plots for all thicknesses and selected elements.
