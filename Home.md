@@ -12,7 +12,7 @@ P(d) = exp(-d/lambda) = exp(-rho*a*d)
 
 with thickness d, wavelength lambda, density rho, and mass attenuation coefficient a.
 
-The Planck distribution was used to calculate the solar radiation for the given energy range (assuming the Sun is a blackbody of temperature T=5280K).
+The Planck distribution was used to calculate the solar radiation for the given energy range (assuming the Sun is a blackbody of temperature T=5700K).
 
 ![](https://lh3.googleusercontent.com/-skJ7_yrP4H8/WAC-NEq9JLI/AAAAAAAA-tM/UAVEb-HZzmUgdZGEnrhx-rRFDu0hUoS0QCL0B/h1982/724272857972446952%253Faccount_id%253D1)
 
