@@ -24,7 +24,7 @@ The length attenuation coefficient was used for Au80Sn20, since mass attenuation
 
 Transmission (probability of survival of a photon) calculated for different thicknesses and elements here: [https://docs.google.com/spreadsheets/d/10zP3_I859V7V5-TaRrLy14ZB9QUGHxzL6B2JENNkAuQ/edit#gid=0](https://docs.google.com/spreadsheets/d/10zP3_I859V7V5-TaRrLy14ZB9QUGHxzL6B2JENNkAuQ/edit#gid=0) 
 
-This can be downloaded as a tarfile of .csv's here: [Google Drive - Solar Public](https://lh3.googleusercontent.com/-skJ7_yrP4H8/WAC-NEq9JLI/AAAAAAAA-tM/UAVEb-HZzmUgdZGEnrhx-rRFDu0hUoS0QCL0B/h1982/724272857972446952%253Faccount_id%253D1)
+This can be downloaded as a tarfile of .csv's here: [Google Drive - Solar Public](https://drive.google.com/open?id=0B8WYnNHcD_EQamRyV2pZYmVnRTQ)
 
 ### Code
 transmission.py
@@ -35,7 +35,6 @@ transmission.py
 ### Output
 Two .pdf files, compare_elements.pdf and compare_thickness.pdf
 
-Example output here: [Google Drive - Solar Public](https://lh3.googleusercontent.com/-skJ7_yrP4H8/WAC-NEq9JLI/AAAAAAAA-tM/UAVEb-HZzmUgdZGEnrhx-rRFDu0hUoS0QCL0B/h1982/724272857972446952%253Faccount_id%253D1)
-
+Example output here: [Google Drive - Solar Public](https://drive.google.com/open?id=0B8WYnNHcD_EQamRyV2pZYmVnRTQ)
 ### Versions
 * 13.10.16 - basic version. Default options are to generate pdf's of plots for all thicknesses and selected elements.
