@@ -10,7 +10,7 @@ The effective area is calculated as the difference between transmission through 
 
 This can be convolved with the detector response function for a more complete solution at high energies. Effects of an aluminum or beryllium attenuator in front of the grid will also be included in a later version.
 
-An additional routine shows the expected number of counts for a typical flare. It uses a X-ray photon spectrum fit with a Maxwell-Boltzmann distribution and power law to the data of the 2002 Feb 20 C7.7-class flare. A future version will distinguish between the thermal and non-thermal components.
+An additional routine shows the expected number of counts for a typical flare. It uses a X-ray photon spectrum fit with a Maxwell-Boltzmann distribution and power law to the data of the 2002 Feb 20 C7.7-class flare.
 
 ### Data
 Energies and mass attenuation coefficients retrieved from NIST: [http://physics.nist.gov/PhysRefData/FFast/html/form.html](http://physics.nist.gov/PhysRefData/FFast/html/form.html) The length attenuation coefficient was used for Au80Sn20, since mass attenuation data could not be provided in this case.
