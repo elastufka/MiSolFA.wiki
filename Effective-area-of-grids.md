@@ -1,5 +1,16 @@
 
 ### Overview
+The effective area of the grid is determined by transmission properties of the grid itself (substrate and slits) combined with the detector response and any attenuation of the incoming light.
+
+This routine performs the calculation for 1 cm^2 of area. The substrate is assumed to contribute 100% of its total area, while the slits contribute 50% of their total area, since approximately 50% of the incoming light passes through the slits (this fraction can of course be adjusted in the code).
+
+The effective area is calculated as the difference between transmission through the grid and transmission through the slits, each multiplied by the fraction they are contributing to the total area:
+
+    A_eff =  substrate_area*substrate_transmission - slit_area*slit_transmission
+
+This can be convolved with the detector response function for a more complete solution at high energies.
+
+
 
 ### Data
 Energies and mass attenuation coefficients retrieved from NIST: [http://physics.nist.gov/PhysRefData/FFast/html/form.html](http://physics.nist.gov/PhysRefData/FFast/html/form.html) The length attenuation coefficient was used for Au80Sn20, since mass attenuation data could not be provided in this case.
