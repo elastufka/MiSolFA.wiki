@@ -24,6 +24,7 @@ Calculates the X-ray distribution for the flare of
 ### Usage
 **IMPORTANT**
 This needs some functions from sswidl to run, so make a shell script to launch sswidl from inside Python:
+
     #!/bin/csh
     source /Users/username/.cshrc
     sswidl
