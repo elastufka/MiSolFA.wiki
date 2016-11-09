@@ -22,6 +22,14 @@ Passes methods for reading data, photon/electron distributions
 Calculates the X-ray distribution for the flare of 
 
 ### Usage
+**IMPORTANT**
+This needs some functions from sswidl to run, so make a shell script to launch sswidl from inside Python:
+    #!/bin/csh
+    source /Users/username/.cshrc
+    sswidl
+
+Then you can do:
+
     erica@glados: python widget_eff_area.py
 
 launches an interactive widget that will plot both the effective area and counts from a medium-sized flare X-ray spectrum vs. energy.
