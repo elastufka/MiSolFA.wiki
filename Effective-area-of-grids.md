@@ -27,7 +27,7 @@ Calculates the X-ray distribution for the flare of
 launches an interactive widget that will plot both the effective area and counts from a medium-sized flare X-ray spectrum vs. energy.
 
 ### Output
-    Plots for selected configurations are stored at: [Google Drive - Solar Public](https://drive.google.com/open?id=0B8WYnNHcD_EQamRyV2pZYmVnRTQ)
+Plots for selected configurations are stored at: [Google Drive - Solar Public](https://drive.google.com/open?id=0B8WYnNHcD_EQamRyV2pZYmVnRTQ)
 
 ### Versions
 * 9.11.16 Basic version. Calculations do not yet include the attenuator or the detector response.
