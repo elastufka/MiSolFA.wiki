@@ -10,6 +10,8 @@ The effective area is calculated as the difference between transmission through 
 
 This can be convolved with the detector response function for a more complete solution at high energies. Effects of an aluminum or beryllium attenuator in front of the grid will also be included in a later version.
 
+An additional routine shows the expected number of counts for a typical flare. It uses a X-ray photon spectrum fit with a Maxwell-Boltzmann distribution and power law to the data of the 2002 Feb 20 C7.7-class flare. A future version will distinguish between the thermal and non-thermal components.
+
 ### Data
 Energies and mass attenuation coefficients retrieved from NIST: [http://physics.nist.gov/PhysRefData/FFast/html/form.html](http://physics.nist.gov/PhysRefData/FFast/html/form.html) The length attenuation coefficient was used for Au80Sn20, since mass attenuation data could not be provided in this case.
 
@@ -42,10 +44,10 @@ Then you can do:
 
     erica@glados: python widget_eff_area.py
 
-launches an interactive widget that will plot both the effective area and counts from a medium-sized flare X-ray spectrum vs. energy.
+launches an interactive widget that will plot both the effective area and number of photons from a medium-sized flare X-ray spectrum vs. energy.
 
 ### Output
-Plots for selected configurations are stored at: [Google Drive - Solar Public](https://drive.google.com/open?id=0B8WYnNHcD_EQamRyV2pZYmVnRTQ)
+Plots for selected configurations are stored at: [Google Drive - Solar Public/grids](https://drive.google.com/open?id=0B8WYnNHcD_EQZkZOckZucVVoRm8)
 
 ### Versions
 * 9.11.16 Basic version. Calculations do not yet include the attenuator or the detector response.
