@@ -8,9 +8,7 @@ The effective area is calculated as the difference between transmission through 
 
     A_eff =  substrate_area*substrate_transmission - slit_area*slit_transmission
 
-This can be convolved with the detector response function for a more complete solution at high energies.
-
-
+This can be convolved with the detector response function for a more complete solution at high energies. Effects of an aluminum or beryllium attenuator in front of the grid will also be included in a later version.
 
 ### Data
 Energies and mass attenuation coefficients retrieved from NIST: [http://physics.nist.gov/PhysRefData/FFast/html/form.html](http://physics.nist.gov/PhysRefData/FFast/html/form.html) The length attenuation coefficient was used for Au80Sn20, since mass attenuation data could not be provided in this case.
