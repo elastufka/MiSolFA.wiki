@@ -51,3 +51,4 @@ Plots for selected configurations are stored at: [Google Drive - Solar Public/gr
 
 ### Versions
 * 9.11.16 Basic version. Calculations do not yet include the attenuator or the detector response.
+* 14.11.16 Two options of attenuator - 100 um Al or 300 um Be - added. Basic detector response included for 1mm CdTe
