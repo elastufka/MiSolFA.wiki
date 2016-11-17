@@ -10,7 +10,7 @@ The effective area is calculated as the difference between transmission through 
 
 A choice of either a 100 um aluminum or 300 um beryllium attenuator in front of the grid is included. The transmission through this front piece is multiplied by the transmission of the grid+substrate to give the total response. 
 
-The CdTe detector response is modeled in a similar fashion to the other materials. We remember however that the effectiveness of the detector is based on the number of photons it stops as opposed to the number that get through. Therefore, we take 1-T_CdTe as the detector's response function.  
+The CdTe detector response is modeled in a similar fashion to the other materials. We remember however that the effectiveness of the detector is based on the number of photons it stops as opposed to the number that get through. Therefore, we take 1-T_CdTe as the detector's response function. 
 
 An additional routine shows the expected number of counts for a typical flare. It uses a X-ray photon spectrum fit with a Maxwell-Boltzmann distribution and power law to the data of the 2002 Feb 20 C7.7-class flare.
 
