@@ -8,7 +8,7 @@ The effective area is calculated as the difference between transmission through 
 
     A_eff =  substrate_area*substrate_transmission - slit_area*slit_transmission
 
-A choice of either a 100 um aluminum or 300 um beryllium attenuator in front of the grid is included. The transmission through this front piece is multiplied by the transmission of the grid+substrate to give the total response. 
+A choice of either a 100 um aluminum or 300 um beryllium attenuator in front of the grid is included. The transmission through this front piece is multiplied by the transmission of the grid+substrate to give the total response. Because there are both a front and rear grid (set of slits etched/deposited onto a substrate) this is multiplied by a factor of 1/2 (should it be squared actually?).
 
 The CdTe detector response is modeled in a similar fashion to the other materials. We remember however that the effectiveness of the detector is based on the number of photons it stops as opposed to the number that get through. Therefore, we take 1-T_CdTe as the detector's response function. 
 
@@ -32,7 +32,7 @@ Calculates the effective area of the grid configuration
 Passes methods for reading data, photon/electron distributions
 
 * flare_XR_dist.py
-Calculates the X-ray distribution for the flare of 
+Calculates the X-ray distribution for the flare of 2002 Feb 20
 
 ### Usage
 **IMPORTANT**
