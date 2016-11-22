@@ -36,6 +36,8 @@ Calculates the X-ray distribution for the flare of
 
 ### Usage
 **IMPORTANT**
+The data location is hard-coded ... will fix that eventually.
+
 This needs some functions from sswidl to run, so make a shell script to launch sswidl from inside Python:
 
     #!/bin/csh
