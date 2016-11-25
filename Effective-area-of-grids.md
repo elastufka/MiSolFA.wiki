@@ -4,7 +4,7 @@ The effective area of the grid is determined by transmission properties of the g
 
 This routine performs the calculation for 1 cm^2 of area. The substrate is assumed to contribute 100% of its total area, while the slits contribute 50% of their total area, since approximately 50% of the incoming light passes through the slits (this fraction can of course be adjusted in the code).
 
-The effective area is calculated as the difference between transmission through the grid and transmission through the slits, each multiplied by the fraction they are contributing to the total area:
+The effective area is calculated as the difference between transmission through the substrate and transmission through the slits, each multiplied by the fraction they are contributing to the total area:
 
     A_eff =  substrate_area*substrate_transmission - slit_area*slit_transmission
 
