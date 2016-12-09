@@ -17,7 +17,7 @@ diffraction_test.py
 
 ### Usage
     >>>execfile('diffraction_test.py')
-    >>>plot_energy_intensity
+    >>>plot_energy_intensity()
 or plotting function of your choice.
 
 ### Output
