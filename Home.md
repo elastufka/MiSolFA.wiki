@@ -4,4 +4,5 @@ Introductory remarks
 * Calculate transmission
 * Effective area of grids
 * Count estimates
+* Diffraction limit of grids
 
