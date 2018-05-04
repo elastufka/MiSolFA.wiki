@@ -8,11 +8,11 @@ P(d) = exp(-d/lambda) = exp(-rho * a * d)
 
 with thickness d, wavelength lambda, density rho, and mass attenuation coefficient a.
 
-The Planck distribution was used to calculate the solar radiation for the given energy range (assuming the Sun is a blackbody of temperature T=5700K).
+Given a grid composed of a substrate and slats of specified areas, the transmission probability is given by:
 
-![](https://lh3.googleusercontent.com/-skJ7_yrP4H8/WAC-NEq9JLI/AAAAAAAA-tM/UAVEb-HZzmUgdZGEnrhx-rRFDu0hUoS0QCL0B/h1982/724272857972446952%253Faccount_id%253D1)
+A_substrate * P_substrate + A_slat * P_slat
 
-Dividing this intensity by the photon energy gives the number of incoming photons (per second per m^2 per energy). A plot of the distribution is included in the output. 
+For a grid with a duty cycle of 0.5, expect 50% transmission at energies where the substrate is transparent and the slats are opaque. 
 
 ### Data
 Energies and mass attenuation coefficients retrieved from NIST: [http://physics.nist.gov/PhysRefData/FFast/html/form.html ](http://physics.nist.gov/PhysRefData/FFast/html/form.html )
@@ -25,12 +25,18 @@ This can be downloaded as a tarfile of .csv's here: [Google Drive - Solar Public
 ### Code
 transmission.py
 
+imager.py
+
+plot4diego.py
+
+gridwinder_plots.py
+
 ### Usage
      erica@glados:~/Path_to_the_data/$ python transmission.py
-
-### Output
-Two .pdf files, compare_elements.pdf and compare_thickness.pdf
 
 Example output here: [Google Drive - Solar Public](https://drive.google.com/open?id=0B8WYnNHcD_EQamRyV2pZYmVnRTQ)
 ### Versions
 * 13.10.16 - basic version. Default options are to generate pdf's of plots for all thicknesses and selected elements.
+* 07.02.17 - object version. Imager object calculates at any thickness (not just those given in the csv) and contains the plot methods
+* 23.11.17 - make the plot for Diego of the uWorks, 'minimal' and 'optimal' configurations
+* 04.05.18 - make the gridwinder plot
