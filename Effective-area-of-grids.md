@@ -2,11 +2,11 @@
 ### Overview
 The effective area of the grid is determined by transmission properties of the grid itself (substrate and slits) combined with the detector response and any attenuation of the incoming light.
 
-This routine performs the calculation for 1 cm^2 of area. The substrate is assumed to contribute 100% of its total area, while the slits contribute 50% of their total area, since approximately 50% of the incoming light passes through the slits (this fraction can of course be adjusted in the code).
+This routine performs the calculation for 1 cm^2 of area. The substrate is assumed to contribute 100% of its total area, while the slats contribute 50% of their total area, since approximately 50% of the incoming light is absorbed by the slats (this fraction can be adjusted in the code).
 
 The effective area is calculated as the difference between transmission through the substrate and transmission through the slits, each multiplied by the fraction they are contributing to the total area:
 
-    A_eff =  substrate_area*substrate_transmission - slit_area*slit_transmission
+    A_eff =  substrate_area*substrate_transmission - slat_area*slat_transmission
 
 A choice of either a 100 um aluminum or 300 um beryllium attenuator in front of the grid is included. The transmission through this front piece is multiplied by the transmission of the grid+substrate to give the total response. Because there are both a front and rear grid (set of slits etched/deposited onto a substrate) this is multiplied by a factor of 1/2 (should it be squared actually?).
 
