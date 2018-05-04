@@ -4,7 +4,7 @@ Exercise in calculating the transmission of grids of different materials and var
 
 Assume a uniform material slab of given thickness. The probability that an incoming photon survives its traverse through the material is:
 
-P(d) = exp(-d/lambda) = exp(-rho*a*d)
+P(d) = exp(-d/lambda) = exp(-rho * a * d)
 
 with thickness d, wavelength lambda, density rho, and mass attenuation coefficient a.
 
